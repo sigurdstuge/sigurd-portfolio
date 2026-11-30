@@ -1,9 +1,16 @@
 import { NavLink } from "react-router-dom";
-
+import "../styles/Header.css"
 
 import { useState } from "react";
+import {Sun, Moon, Clock} from "lucide-react"
+import type { ThemePreference } from "../types/Theme"
 
-const Header = () => {
+interface HeaderProps {
+themePreference: ThemePreference
+  changeThemePreference: (preference: ThemePreference) => void
+}
+
+const Header = ({themePreference, changeThemePreference}: HeaderProps) => {
   const [expanded, setExpanded] = useState(false)
 
   return (
@@ -13,6 +20,7 @@ const Header = () => {
         <NavLink className="nav-link fs-3" to="/">
           My portfolio
         </NavLink>
+         
 
         <button
           className="navbar-toggler"
@@ -60,9 +68,38 @@ const Header = () => {
                 Utdanning
               </NavLink>
             </li>
+            <div>
+              <button
+              type="button"
+              className="theme-toggle"
+              onClick={() => changeThemePreference("light")}
+              aria-label="light mode"
+              aria-pressed={themePreference === "light"}
+              >
+                <Sun />
+              </button>
+              <button
+              type="button"
+              className="theme-toggle"
+              onClick={() => changeThemePreference("dark")}
+              aria-label="dark mode"
+              aria-pressed={themePreference === "dark"}
+              >
+                <Moon/>
+              </button>
 
-
+              <button
+              type="button"
+              className="theme-toggle"
+              onClick={() => changeThemePreference("auto")}
+              aria-label="auto mode"
+              aria-pressed={themePreference === "auto"}
+              >
+                <Clock/>
+              </button>
+            </div>
           </ul>
+        
         </div>
 
       </nav>
