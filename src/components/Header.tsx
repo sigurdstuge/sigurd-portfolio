@@ -17,7 +17,7 @@ const Header = ({themePreference, changeThemePreference}: HeaderProps) => {
 <header className="header sticky-top">
       <nav className="navbar navbar-expand-lg d-flex justify-content-between p-4">
 
-        <NavLink className="nav-link fs-3" to="/">
+        <NavLink className="navbar-brand" to="/">
           My portfolio
         </NavLink>
          
@@ -37,11 +37,11 @@ const Header = ({themePreference, changeThemePreference}: HeaderProps) => {
           className={`collapse navbar-collapse ${expanded ? "show" : ""}`}
           id="navbarContent"
         >
-          <ul className="navbar-nav ms-auto flex-lg-row gap-3 gap-lg-5 list-unstyled">
+          <ul className="navbar-nav ms-auto flex-lg-row gap-3 gap-lg-4 list-unstyled">
 
             <li className="nav-item">
               <NavLink
-                className="nav-link fs-3"
+                className="nav-link"
                 to="/projects"
                 onClick={() => setExpanded(false)}
               >
@@ -51,7 +51,7 @@ const Header = ({themePreference, changeThemePreference}: HeaderProps) => {
 
             <li className="nav-item">
               <NavLink
-                className="nav-link fs-3"
+                className="nav-link"
                 to="/experience"
                 onClick={() => setExpanded(false)}
               >
@@ -61,14 +61,14 @@ const Header = ({themePreference, changeThemePreference}: HeaderProps) => {
 
             <li className="nav-item">
               <NavLink
-                className="nav-link fs-3"
+                className="nav-link"
                 to="/education"
                 onClick={() => setExpanded(false)}
               >
                 Utdanning
               </NavLink>
             </li>
-            <div>
+            <div className="theme-selector">
               <button
               type="button"
               className="theme-toggle"

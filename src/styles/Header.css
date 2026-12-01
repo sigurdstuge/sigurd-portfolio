@@ -1,0 +1,53 @@
+.header {
+
+}
+.header .nav-link {
+	font-size: 1.5rem;
+	font-weight: 500;
+	color: var(--secondary-text);
+	transition: color 0.2s ease;
+}
+
+.header .nav-link:hover {
+	color: var(--secondary-color);
+}
+
+.navbar-brand {
+	font-size: 4rem;
+	font-weight: 700;
+	color: var(--accent-color);
+	text-decoration: none;
+	transition: color 0.2s ease;
+}
+
+.theme-selector {
+display: flex;
+align-items: center;
+gap: 0.4rem;
+padding: 0.4rem;
+border-radius: 5.0rem;
+background-color: var(--card-bg);
+}
+
+.theme-selector:hover {
+	color: gray;
+}
+
+.theme-toggle {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 36px;
+	height: 36px;
+	border: none;
+	border-radius: 100%;
+	background-color: transparent;
+	color: var(--secondary-text);
+	cursor: pointer;
+	transition: all 0.2s ease;
+}
+/* lyser ved aktiv knapp */
+.theme-toggle[aria-pressed="true"] {
+	color: var(--accent-color);
+	background-color: var(--bg-color);
+}
