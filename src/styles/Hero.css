@@ -1,0 +1,53 @@
+.hero {
+	max-width: 1500px;
+	margin: 0 auto;
+	padding: 6rem clamp(1.5rem, 5vh, 6rem) ; 
+}
+
+.hero-content {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 1.5rem;
+	/* max-width: 950px; */
+}
+
+.gradient-heading {
+	font-size: 5rem;
+	font-weight: 700;
+	margin: 0;
+}
+
+.hero-title {
+	font-size: clamp(1.3rem, 3vh, 2rem);
+	font-weight: 400;
+	color: var(--accent-color);
+	margin: 0;
+}
+
+
+.hero-description {
+	font-size: 1.5rem;
+	line-height: 1.8;
+	color: var(--secondary-text);
+}
+
+.hero-button {
+display: inline;
+align-items: center;
+justify-content: center;
+gap: 0.75;
+padding: 0.8rem 1.5rem;
+text-decoration: none;
+line-height: 3;
+background-color: var(--accent-color);
+color: var(--text-color);
+border-radius: 1rem;
+font-weight: 500;
+transition: all 0.2s ease;
+}
+
+.hero-button:hover {
+	background-color: var(--card-bg);
+	color: var(--accent-color);
+}
