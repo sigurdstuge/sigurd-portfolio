@@ -1,8 +1,14 @@
-import Topic from "../components/Topic"
+import Hero from "../components/Hero"
+import About from "../sections/About"
 
 const HomePage = () => {
 return(
-	<Topic/>
+	<main>
+	<Hero/>
+	<About/>
+	</main>
+
+	
 )
 }
 
