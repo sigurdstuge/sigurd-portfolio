@@ -4,11 +4,11 @@ import { jobs } from "../data/Jobs";
 const Jobs = () => {
 return(
 
-	<section id="experience">
+	<section id="experience" className="job-section">
 
 		<h2>Jobb erfaring</h2>
 
-		<div className="jobs-grid">
+		<div className="job-grid">
 			{jobs.map((job) =>(
 				<JobCards key={job.id} job={job}/>
 			))}

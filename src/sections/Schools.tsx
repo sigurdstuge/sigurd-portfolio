@@ -3,7 +3,7 @@ import { schools } from "../data/Schools";
 
 const Schools = () => {
 	return(
-		<section id="schools">
+		<section id="schools" className="school-section">
 			<h2>Utdanning</h2>
 
 			<div className="school-grid">

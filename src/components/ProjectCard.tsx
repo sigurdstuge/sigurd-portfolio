@@ -2,6 +2,9 @@
 	ProjectCard as ProjectCardType
 } from "../types/Card"
 
+
+import "../styles/Card.css"
+
 interface ProjectCardProps {
 	project: ProjectCardType
 }
@@ -9,8 +12,8 @@ interface ProjectCardProps {
 const ProjectCard = ({project}: ProjectCardProps) => {
 
 	return(
-		<article className="card-body">
-			<h2>{project.name}</h2>
+		<article className="project-card">
+			<h1>{project.name}</h1>
 			<div className="card-tags">
 			   {project.tags.map((tag) => (
           <span key={tag} className="card-tag">
@@ -18,8 +21,8 @@ const ProjectCard = ({project}: ProjectCardProps) => {
           </span>
         ))}
 			</div>
-			<p>{project.description}</p>
-			<a href={project.href}>les mer</a>
+			<p className="project-description"> {project.description}</p>
+			<a href={project.href} className="project-href">les mer</a>
 		</article>
 	)
 }

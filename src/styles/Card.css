@@ -1,0 +1,119 @@
+/* styling prosjektkort */
+.project-section {
+	display: flex;
+	flex-direction: column;
+	gap: 4rem;
+	max-width: 1500px;
+	margin: 0 auto;
+	padding: clamp(1.5rem, 5vw, 6rem);
+}
+
+.projects-grid {
+	  display: grid;
+  	  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+	  /* grid-template-columns: 1fr 1fr 1fr 1fr; */
+  	  gap: 4rem;
+}
+
+.project-card {
+	background-color: var(--accent-bg);
+	border: solid 1px transparent;
+	border-radius: 1rem;
+	display: flex;
+	flex-direction: column;
+	padding: 0.5rem;
+	justify-content: space-between;
+	box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.8);
+	gap: 1rem;
+}
+
+.card-tags {
+display: flex;
+flex-wrap: wrap;
+gap: 0.5rem;
+}
+
+.card-tag {
+	background-color: var(--accent-color);
+	padding: 0.3rem 0.75rem;
+	border-radius: 0.5rem;
+	font-size: 1rem;
+}
+
+.project-description {
+	font-size: 1rem;
+	line-height: 1.8;
+	color: var(--secondary-text);
+}
+
+.project-href {
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 0.75;
+cursor: pointer;
+font-weight: 400;
+text-decoration: none;
+padding: 0.5rem 1.10rem;
+background-color: var(--bg-color);
+color: var(--text-color);
+border-radius: 1rem;
+font-weight: 500;
+transition: all 0.2s ease; 
+
+}
+.project-href:hover {
+	background-color: var(--card-bg);
+	color: var(--accent-color);
+}
+
+/* styling jobbkort og skolekort */
+
+.job-section, .school-section {
+	display: flex;
+	flex-direction: column;
+	gap: 4rem;
+	max-width: 1500px;
+	margin: 0 auto;
+	padding: clamp(1.5rem, 5vw, 6rem);
+}
+
+.job-grid, .school-grid {
+	display: flex;
+	flex-direction: column;
+	gap: 2rem;
+}
+
+.job-card, .school-card {
+	background-color: var(--accent-bg);
+	border: solid 1px transparent;
+	border-radius: 1rem;
+	display: flex;
+	flex-direction: column;
+	padding: 1.5rem;
+	justify-content: space-between;
+	box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.8);
+	gap: 1rem;
+}
+
+
+
+
+.job-details, .school-details {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	flex-wrap: wrap;
+}
+
+.job-workTitle, .school-studyProgram {
+	color: var(--accent-color);
+}
+
+
+
+
+/* styling  */
+
+
+
