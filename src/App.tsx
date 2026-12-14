@@ -10,6 +10,7 @@ import JobPage from './pages/JobPage'
 import SchoolPage from './pages/SchoolPage'
 import Header from './components/Header'
 import type { Theme, ThemePreference } from './types/Theme'
+import Footer from './components/Footer'
 
 
 
@@ -83,10 +84,11 @@ function App() {
 
         
       </Routes>
+      <Footer/>
       </div>
 	</BrowserRouter>
 
-
+    
    
     </>
   )

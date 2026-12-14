@@ -1,0 +1,24 @@
+.footer {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	gap: 2rem;
+	padding: 2rem;
+	justify-content: space-around;
+}
+
+.footer-links {
+	display: flex;
+	gap: 2rem;
+}
+
+.footer-copyright {}
+
+@media screen and (max-width: 627px) {
+	.footer {
+		display: flex;
+		flex-direction: column;
+		
+	
+	}
+} 
