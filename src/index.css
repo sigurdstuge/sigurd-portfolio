@@ -6,6 +6,7 @@
   --card-bg: #1e293b;
   --secondary-text: #94a3b8;
   --accent-color: #60a5fa;
+  --accent-bg: #e2e8f0;
 
   font-family: system-ui, sans-serif;
   color-scheme: light;
@@ -17,6 +18,7 @@
   --card-bg: #1e293b;
   --secondary-text: #94a3b8;
   --accent-color: #60a5fa;
+  --accent-bg: #1e293b;
 
   color-scheme: dark;
 }
